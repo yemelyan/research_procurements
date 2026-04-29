@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local secrets
+.env
+config.local.py
+*.key
+*.pem
+
+# Generated outputs/logs
+evaluation_runs/
+raw_responses/
+*.log
+extraction_*.xlsx
+bid_level_extracted*.xlsx
+extraction_log*.csv
+extraction_*_log.csv
+*.xlsx
+!inventory.xlsx
+!inventory_v3.xlsx

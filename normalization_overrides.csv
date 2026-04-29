@@ -1,0 +1,2 @@
+﻿procurement_id,field_name,original_value,normalized_value,reason,provider,model
+100770,bid_level_rows,3,1,"Removed non-evidenced non-winner bidder rows: SIA ""Proof IT"", AS ""EMERGN""",openai,gpt-4.1-mini
