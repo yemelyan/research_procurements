@@ -1,0 +1,13 @@
+﻿tender_id,level,entity_key,field,expected,extracted,error_type,model_flags_issues
+115260,bid,"SIA ""Sunstar Group"" (Ex. ""Media Control"" SIA)",company_name,"SIA ""Sunstar Group"" (Ex. ""Media Control"" SIA)",,missing_bidder_in_extraction,
+115260,bid,"SIA ""GRIF""",company_name,"SIA ""GRIF""",,missing_bidder_in_extraction,
+115260,bid,"SIA ""FN-SERVISS""",company_name,"SIA ""FN-SERVISS""",,missing_bidder_in_extraction,
+115260,bid,"SIA ""Darba drošības centrs""",company_name,"SIA ""Darba drošības centrs""",,missing_bidder_in_extraction,
+115426,bid,"""BRI"" SIA ",company_name,"""BRI"" SIA ",,missing_bidder_in_extraction,"Winner name not confidently evidenced in selected document text: SIA ""Tet"" | Potential hallucinated bidder rows removed due to missing text evidence."
+117427,bid,"SIA ""Aims Latvija""",company_name,"SIA ""Aims Latvija""",,missing_bidder_in_extraction,
+117427,bid,"SIA ""Aims Latvia""",company_name,,"SIA ""Aims Latvia""",extra_bidder_not_in_gold,
+118575,bid,"SIA ""Ardenis""; SIA ""Firma L4""",company_name,"SIA ""Ardenis""; SIA ""Firma L4""",,missing_bidder_in_extraction,
+118575,bid,"SIA ""Firma L4""; SIA ""Ardenis""",company_name,,"SIA ""Firma L4""; SIA ""Ardenis""",extra_bidder_not_in_gold,
+138937,bid,"Biedrība ""BALTIJAS KRASTI""",company_name,"Biedrība ""BALTIJAS KRASTI""",,missing_bidder_in_extraction,
+138937,bid,"""BALTIJAS KRASTI"" Biedrība",company_name,,"""BALTIJAS KRASTI"" Biedrība",extra_bidder_not_in_gold,
+144180,bid,"SIA ""ESTONIAN, LATVIAN & LITHUANIAN ENVIRONMENT""",company_name,"SIA ""ESTONIAN, LATVIAN & LITHUANIAN ENVIRONMENT""",,missing_bidder_in_extraction,

@@ -1,0 +1,7 @@
+﻿tender_id,level,entity_key,field,expected,extracted,error_type,model_flags_issues
+115426,bid,"""BRI"" SIA ",company_name,"""BRI"" SIA ",,missing_bidder_in_extraction,"Winner name not confidently evidenced in selected document text: SIA ""Tet"" | Potential hallucinated bidder rows removed due to missing text evidence."
+117427,bid,"SIA ""Aims Latvija""",company_name,"SIA ""Aims Latvija""",,missing_bidder_in_extraction,
+117427,bid,Aims Latvia SIA,company_name,,Aims Latvia SIA,extra_bidder_not_in_gold,
+118575,bid,"SIA ""Ardenis""; SIA ""Firma L4""",company_name,"SIA ""Ardenis""; SIA ""Firma L4""",,missing_bidder_in_extraction,"Winner contradiction auto-resolved: 'ESTONIAN, LATVIAN & LITHUANIAN ENVIRONMENT SIA' -> 'Firma L4; Ardenis' (lowest-price rule)."
+118575,bid,Firma L4; Ardenis,company_name,,Firma L4; Ardenis,extra_bidder_not_in_gold,"Winner contradiction auto-resolved: 'ESTONIAN, LATVIAN & LITHUANIAN ENVIRONMENT SIA' -> 'Firma L4; Ardenis' (lowest-price rule)."
+144180,bid,"SIA ""ESTONIAN, LATVIAN & LITHUANIAN ENVIRONMENT""",company_name,"SIA ""ESTONIAN, LATVIAN & LITHUANIAN ENVIRONMENT""",,missing_bidder_in_extraction,

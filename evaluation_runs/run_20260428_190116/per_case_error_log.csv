@@ -1,0 +1,55 @@
+﻿tender_id,level,entity_key,field,expected,extracted,error_type
+99723,bid,"SIA ""Corporate Systems""",disqualification_reason,"Tehniskais piedāvājums neatbilst Konkursa nolikuma 2.pielikuma ""Tehniskā specifikācija"" 24.prasībai.",tehniskais piedāvājums neatbilst Konkursa nolikuma 2.pielikuma “Tehniskā specifikācija” 24.prasībai,mismatch
+99723,bid,"SIA ""CODEX""",disqualification_reason,"Iesniegtais piedāvājums neatbilst Konkursa nolikuma 2.pielikumā ""Tehniskā specifikācija"" 11. un 17.prasībai.",iesniegtais piedāvājums neatbilst Konkursa nolikuma 2.pielikumā “Tehniskā specifikācija” 11. un 17.prasībai,mismatch
+100770,bid,"SIA ""ZZ Dats""",bid_status,WON,LOST,mismatch
+100770,bid,"SIA ""ZZ Dats""",secondary_bidders," iSense Technologies, UAB",,mismatch
+100770,bid,"AS ""EMERGN""",bid_status,LOST,WON,mismatch
+114643,bid,Unifiedpost AS,bid_status,WON,UNKNOWN,mismatch
+114845,bid,"SIA ""Poligrāfijas grupa Mūkusala""",bid_amount,29220,2435.0,mismatch
+114845,bid,"SIA ""Poligrāfijas grupa Mūkusala""",secondary_bidders,,Sabiedrība ar ierobežotu atbildību “RELLER”,mismatch
+114854,bid,"SIA ""SunGIS""",bid_amount,40760,,mismatch
+114877,bid,"SIA ""ADOPT procurement""",disqualification_reason,"Vērtēšanas rezultātā, Komisija konstatēja, ka pretendenta – Sabiedrības ar ierobežotu atbildību “ADOPT procurement”, Reģ.Nr.40203492624, sniegtā atsauksme neapliecina Nolikuma prasībām atbilstošu pieredzi.",pretendenta sniegtā atsauksme neapliecina Nolikuma prasībām atbilstošu pieredzi,mismatch
+115260,bid,"SIA ""Sunstar Group"" (Ex. ""Media Control"" SIA)",bid_amount,28800,,mismatch
+115260,bid,"SIA ""GRIF""",bid_status,WON,DISQUALIFIED,mismatch
+115260,bid,"SIA ""GRIF""",bid_amount,25080,,mismatch
+115260,bid,"SIA ""GRIF""",disqualification_reason,,piedāvājums neatbilst nolikuma prasībām,mismatch
+115260,bid,"SIA ""FN-SERVISS""",bid_amount,29500,,mismatch
+115260,bid,"SIA ""Darba drošības centrs""",bid_status,LOST,WON,mismatch
+115260,bid,"SIA ""Darba drošības centrs""",bid_amount,26348,,mismatch
+115417,bid,"SIA ""REPRISE""",bid_status,LOST,DISQUALIFIED,mismatch
+115417,bid,"SIA ""REPRISE""",disqualification_reason,,piedāvājums neatbilst nolikuma prasībām,mismatch
+115426,bid,"SIA ""Tet Latvija""",bid_amount,27360,,mismatch
+115426,bid,"""BRI"" SIA",bid_amount,34200,,mismatch
+118575,bid,"SIA ""Estonian, Latvian & Lithuanian Environment""",bid_amount,37190,,mismatch
+118575,bid,"SIA ""Ardenis""; SIA ""Firma L4""",bid_amount,29500,,mismatch
+118575,bid,"SIA ""Ardenis""; SIA ""Firma L4""",disqualification_reason,"pamatojoties uz Nolikuma 4.5.1., 4.5.2. un 4.5.3. apakšpunktos noteiktajām prasībām — piedāvājums neatbilst ekspertu kvalifikācijas un pieredzes prasībām enerģētikas, lauksaimniecības un emisiju prognožu jomās.","nav atbilstošs Iepirkuma nolikuma 4.5.1., 4.5.2. un 4.5.3.apakšpunktos noteiktajām prasībām",mismatch
+118597,bid,"SIA ""Eiro Personāls""",bid_amount,,11500.0,mismatch
+118597,bid,"SIA ""Eiro Personāls""",disqualification_reason,tehniskais piedāvājums neatbilst tehniskās specifikācijas prasībām,"tehniskais piedāvājums neatbilst tehniskās specifikācijas prasībām, nolikuma 13.7.2.punkts",mismatch
+118971,bid,SIA CSE COE,bid_amount,16480,,mismatch
+118971,bid,"SIA ""Zeppelin""",bid_amount,10900,,mismatch
+118971,bid,"SIA ""InnoMatrix""",bid_amount,24885,,mismatch
+118971,bid,"SIA ""ERNST & YOUNG BALTIC""",bid_amount,15362,,mismatch
+118971,bid,SIA “Jaunatnes laboratorija” ; SIA “AC Konsultācijas”,bid_amount,20000,,mismatch
+118971,bid,"""KPMG Baltics SIA""",bid_amount,35900,,mismatch
+119172,bid,VCG Ekspertu grupa,disqualification_reason,Finanšu piedāvājums neatbilst iepirkuma nolikumā noteiktajām piedāvājuma sastāva un noformējuma prasībām,"Finanšu piedāvājums neatbilst iepirkuma nolikumā noteiktajām piedāvājuma sastāva un noformējuma prasībām, iepirkuma nolikuma 14.punkts",mismatch
+119172,bid,SIA “LATIO”,bid_amount,638.2,,mismatch
+119172,bid,"SIA ""Valgunda""",bid_amount,211.2,,mismatch
+119172,bid,"SIA ""EIROEKSPERTS”",bid_amount,361,,mismatch
+119172,bid,"SIA ""Vindeks""",bid_amount,258.71,,mismatch
+119172,bid,"SIA ""LVKV""",bid_amount,255.4,,mismatch
+119172,bid,"SIA ""DZIETI""",bid_amount,217,,mismatch
+119841,bid,"SIA ""CSE COE""",bid_amount,8420,,mismatch
+119841,bid,"SIA ""Audita Akadēmija""",bid_amount,7489,,mismatch
+119841,bid,"""Ķemers Business and Law Company"" SIA",bid_amount,15800,,mismatch
+119841,bid,"""Ernst & Young Baltic"" SIA",bid_amount,10405,,mismatch
+121252,bid,"SIA ""Fontes Executive Search""",disqualification_reason,pretendenta norādītā kvalifikācija neatbilst nolikuma 3.4.1.5.1. un 3.4.1.5.2.apakšpunkta prasībai,"Nepiešķirt līguma slēgšanas tiesības atklātā konkursā “Personāla atlases konsultanta pakalpojumi augsta līmeņa vadītāju atlases procesā”, identifikācijas Nr. VM 2024/10/vm, SIA “Fontes Executive Search”, vienotais reģistrācijas Nr. 50003764641, pamatojoties uz Publisko iepirkumu likuma 41.panta pirmo daļu un atklāta konkursa nolikuma 4.4.5.punktu, jo pretendenta norādītā kvalifikācija neatbilst nolikuma 3.4.1.5.1. un 3.4.1.5.2.apakšpunkta prasībai.",mismatch
+132083,bid,"SIA ""421C""",disqualification_reason,piedāvājums neatbilst Iepirkuma nolikuma 32.1. un 27. punkta prasībai,"pretendenta SIA ""421C"" iesniegtais piedāvājums neatbilst Iepirkuma nolikuma 32.1. un 27. punkta prasībai",mismatch
+137372,bid,Triophore OÜ,bid_amount,99000,33000.0,mismatch
+138937,bid,"SIA ""KPMG Baltics""",bid_amount,32800,,mismatch
+138937,bid,"SIA ""Ernst & Young Baltic""",bid_amount,33345,,mismatch
+138937,bid,"Futurcene SIA; SIA ""INLUD Group""",bid_amount,28500,,mismatch
+138937,bid,"Futurcene SIA; SIA ""INLUD Group""",disqualification_reason,"Saskaņā ar Iepirkuma nolikuma 3.4.1. un 4.12.5. punktu Komisija konstatēja, ka uz pretendentu – piegādātāju apvienību, ko veido Futurcene SIA un SIA ""INLUD Group"" ir attiecināms Publisko iepirkumu likuma 42. panta otrās daļas 2. punktā norādītais izslēgšanas iemesls.",Publisko iepirkumu likuma 42. panta otrās daļas 2. punkts,mismatch
+138937,bid,Ezeru un purvu izpētes centrs,bid_amount,33500,,mismatch
+138937,bid,"Biedrība ""BALTIJAS KRASTI""",bid_amount,38888,,mismatch
+148763,bid,"SIA ""KPMG Baltics""",bid_amount,31386,,mismatch
+148763,bid,"SIA ""EcoRestore""",bid_amount,39000,,mismatch

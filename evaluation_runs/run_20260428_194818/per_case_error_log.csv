@@ -1,0 +1,11 @@
+﻿tender_id,level,entity_key,field,expected,extracted,error_type
+99723,bid,"SIA ""ZZ Dats""",bid_status,LOST,DISQUALIFIED,mismatch
+99723,bid,"SIA ""ZZ Dats""",disqualification_reason,,piedāvājums neatbilst Konkursa nolikuma 2.pielikumā “Tehniskā specifikācija” 11. un 17.prasībai,mismatch
+100770,bid,"SIA ""ZZ Dats""",bid_status,WON,LOST,mismatch
+100770,bid,"SIA ""ZZ Dats""",secondary_bidders," iSense Technologies, UAB",,mismatch
+100770,bid,"AS ""EMERGN""",bid_status,LOST,WON,mismatch
+115260,bid,"SIA ""GRIF""",bid_status,WON,DISQUALIFIED,mismatch
+115260,bid,"SIA ""GRIF""",disqualification_reason,,"Noraidīt piedāvājumu, jo neatbilst iepirkuma nosacījumiem",mismatch
+115260,bid,"SIA ""Darba drošības centrs""",bid_status,LOST,WON,mismatch
+118597,bid,"SIA ""Executive Search Baltic""",bid_status,LOST,DISQUALIFIED,mismatch
+118597,bid,"SIA ""Executive Search Baltic""",disqualification_reason,,tehniskais piedāvājums neatbilst tehniskās specifikācijas prasībām (sk. 25.04.2024. komisijas sēdes protokolu Nr.6),mismatch

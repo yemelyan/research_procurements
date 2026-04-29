@@ -1,0 +1,10 @@
+﻿field,correct,total,accuracy
+bid.bid_amount,81,87,0.9310344827586207
+bid.bid_status,79,87,0.9080459770114943
+bid.company_name,87,87,1.0
+bid.disqualification_reason,76,87,0.8735632183908046
+bid.secondary_bidders,85,87,0.9770114942528736
+tender.award_method_type,38,38,1.0
+tender.award_value,31,38,0.8157894736842105
+tender.price_weight,38,38,1.0
+tender.quality_weight,38,38,1.0

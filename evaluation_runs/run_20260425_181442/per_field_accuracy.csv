@@ -1,0 +1,16 @@
+﻿field,correct,total,accuracy
+bid.bid_amount,83,88,0.9431818181818182
+bid.bid_status,75,88,0.8522727272727273
+bid.bidder_origin,85,88,0.9659090909090909
+bid.disqualification_reason,82,88,0.9318181818181818
+bid.secondary_bidders,87,88,0.9886363636363636
+tender.award_method_type,38,38,1.0
+tender.award_value,32,38,0.8421052631578947
+tender.award_value_type,31,38,0.8157894736842105
+tender.bid_ceiling_value,1,3,0.3333333333333333
+tender.ex_ante_deliverable_required,38,38,1.0
+tender.framework_agreement,37,38,0.9736842105263158
+tender.max_winners,38,38,1.0
+tender.price_weight,38,38,1.0
+tender.pricing_structure,33,38,0.868421052631579
+tender.quality_weight,38,38,1.0

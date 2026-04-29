@@ -1,0 +1,14 @@
+﻿tender_id,level,entity_key,field,expected,extracted,error_type
+100770,bid,"SIA ""ZZ Dats""",bid_status,WON,LOST,mismatch
+100770,bid,"SIA ""ZZ Dats""",secondary_bidders," iSense Technologies, UAB",,mismatch
+100770,bid,"AS ""EMERGN""",bid_status,LOST,WON,mismatch
+114877,bid,"SIA ""ADOPT procurement""",bid_status,DISQUALIFIED,LOST,mismatch
+114877,bid,"SIA ""ADOPT procurement""",disqualification_reason,"Vērtēšanas rezultātā, Komisija konstatēja, ka pretendenta – Sabiedrības ar ierobežotu atbildību “ADOPT procurement”, Reģ.Nr.40203492624, sniegtā atsauksme neapliecina Nolikuma prasībām atbilstošu pieredzi.",,mismatch
+115260,bid,"SIA ""GRIF""",bid_status,WON,LOST,mismatch
+115260,bid,"SIA ""Darba drošības centrs""",bid_status,LOST,WON,mismatch
+117427,bid,"SIA ""Eiro Personāls""",bid_status,WON,LOST,mismatch
+117427,bid,"SIA ""Aims Latvija""",bid_status,LOST,WON,mismatch
+119172,bid,VCG Ekspertu grupa,bid_status,DISQUALIFIED,LOST,mismatch
+119172,bid,VCG Ekspertu grupa,disqualification_reason,Finanšu piedāvājums neatbilst iepirkuma nolikumā noteiktajām piedāvājuma sastāva un noformējuma prasībām,,mismatch
+119172,bid,"SIA ""Vindeks""",bid_status,WON,LOST,mismatch
+119172,bid,"SIA ""LVKV""",bid_status,WON,LOST,mismatch

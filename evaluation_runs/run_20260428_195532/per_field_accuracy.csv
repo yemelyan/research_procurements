@@ -1,0 +1,5 @@
+﻿field,correct,total,accuracy
+bid.bid_status,82,92,0.8913043478260869
+bid.company_name,92,92,1.0
+bid.disqualification_reason,90,92,0.9782608695652174
+bid.secondary_bidders,91,92,0.9891304347826086

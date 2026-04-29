@@ -1,0 +1,56 @@
+﻿tender_id,level,entity_key,field,expected,extracted,error_type
+107275,tender,107275_L1,award_value_type,CEILING,FINAL,mismatch
+107275,tender,107275_L1,pricing_structure,RATE_BASED,LUMP_SUM,mismatch
+113920,tender,113920_L1,award_value_type,FINAL,CEILING,mismatch
+113920,tender,113920_L1,award_value,120000,,mismatch
+114643,tender,114643_L1,award_value,12866,,mismatch
+114854,tender,114854_L1,award_value,40760,41999.0,mismatch
+115260,tender,115260_L1,award_value,25080,1045.0,mismatch
+115314,tender,115314_L1,award_value,41999,17735.0,mismatch
+115952,tender,115952_L1,pricing_structure,RATE_BASED,LUMP_SUM,mismatch
+118921,tender,118921_L1,award_value_type,CEILING,FINAL,mismatch
+118921,tender,118921_L1,pricing_structure,RATE_BASED,LUMP_SUM,mismatch
+119172,tender,119172_L1,pricing_structure,RATE_BASED,LUMP_SUM,mismatch
+119172,tender,119172_L1,framework_agreement,0,1,mismatch
+119841,tender,119841_L1,award_value_type,FINAL,CEILING,mismatch
+119841,tender,119841_L1,award_value,8420,,mismatch
+122084,tender,122084_L1,bid_ceiling_value,28000.00,28000.0,mismatch
+125837,tender,125837_L1,bid_ceiling_value,41999,41999.0,mismatch
+129732,tender,129732_L1,award_value_type,CEILING,FINAL,mismatch
+129732,tender,129732_L1,pricing_structure,RATE_BASED,LUMP_SUM,mismatch
+133171,tender,133171_L1,award_value_type,CEILING,FINAL,mismatch
+137372,tender,137372_L1,award_value_type,CEILING,FINAL,mismatch
+115426,bid,"""BRI"" SIA ",company_name,"""BRI"" SIA ",,missing_bidder_in_extraction
+117427,bid,"SIA ""Aims Latvija""",company_name,"SIA ""Aims Latvija""",,missing_bidder_in_extraction
+117427,bid,Aims Latvia SIA,company_name,,Aims Latvia SIA,extra_bidder_not_in_gold
+118575,bid,"SIA ""Ardenis""; SIA ""Firma L4""",company_name,"SIA ""Ardenis""; SIA ""Firma L4""",,missing_bidder_in_extraction
+118575,bid,Firma L4; Ardenis,company_name,,Firma L4; Ardenis,extra_bidder_not_in_gold
+144180,bid,"SIA ""ESTONIAN, LATVIAN & LITHUANIAN ENVIRONMENT""",company_name,"SIA ""ESTONIAN, LATVIAN & LITHUANIAN ENVIRONMENT""",,missing_bidder_in_extraction
+99723,bid,"SIA ""Corporate Systems""",disqualification_reason,"Tehniskais piedāvājums neatbilst Konkursa nolikuma 2.pielikuma ""Tehniskā specifikācija"" 24.prasībai.",Tehniskais piedāvājums neatbilst Konkursa nolikuma 2.pielikuma “Tehniskā specifikācija” 24.prasībai.,mismatch
+99723,bid,"SIA ""CODEX""",disqualification_reason,"Iesniegtais piedāvājums neatbilst Konkursa nolikuma 2.pielikumā ""Tehniskā specifikācija"" 11. un 17.prasībai.",Piedāvājums neatbilst Konkursa nolikuma 2.pielikumā “Tehniskā specifikācija” 11. un 17.prasībai.,mismatch
+100770,bid,"SIA ""ZZ Dats""",bidder_origin,LV; LT,LV,mismatch
+100770,bid,"SIA ""ZZ Dats""",secondary_bidders," iSense Technologies, UAB",,mismatch
+113920,bid,Planet Labs Germany GmbH,bid_status,WON,UNKNOWN,mismatch
+113920,bid,Planet Labs Germany GmbH,bidder_origin,DE,non-LV,mismatch
+114643,bid,Unifiedpost AS,bid_status,WON,UNKNOWN,mismatch
+114854,bid,"SIA ""SunGIS""",bid_amount,40760,41999.0,mismatch
+114877,bid,Unifiedpost AS,bid_status,WON,LOST,mismatch
+114877,bid,"SIA ""ADOPT procurement""",bid_status,DISQUALIFIED,WON,mismatch
+114877,bid,"SIA ""ADOPT procurement""",disqualification_reason,"Vērtēšanas rezultātā, Komisija konstatēja, ka pretendenta – Sabiedrības ar ierobežotu atbildību “ADOPT procurement”, Reģ.Nr.40203492624, sniegtā atsauksme neapliecina Nolikuma prasībām atbilstošu pieredzi.",atsauksme neapliecina Nolikuma prasībām atbilstošu pieredzi,mismatch
+115260,bid,"SIA ""GRIF""",bid_amount,25080,1045.0,mismatch
+118575,bid,"SIA ""Estonian, Latvian & Lithuanian Environment""",bid_status,WON,LOST,mismatch
+118597,bid,"SIA ""Eiro Personāls""",bid_amount,,11500.0,mismatch
+118597,bid,"SIA ""Eiro Personāls""",disqualification_reason,tehniskais piedāvājums neatbilst tehniskās specifikācijas prasībām,tehniskais piedāvājums neatbilst tehniskās specifikācijas prasībām (sk. 25.04.2024. komisijas sēdes protokolu Nr.6),mismatch
+119172,bid,VCG Ekspertu grupa,bid_amount,,10770.0,mismatch
+119172,bid,SIA “LATIO”,bid_amount,638.2,56820.0,mismatch
+119841,bid,"SIA ""CSE COE""",bid_status,WON,LOST,mismatch
+119841,bid,"SIA ""Audita Akadēmija""",bid_status,DISQUALIFIED,WON,mismatch
+125837,bid,"SIA ""KPMG Baltics"" (ex ""KPMG Baltics AS"")",bid_status,WON,UNKNOWN,mismatch
+125837,bid,"SIA ""Ernst & Young Baltic""",bid_status,LOST,UNKNOWN,mismatch
+132083,bid,"SIA ""WEB MASTERS""",bid_status,WON,LOST,mismatch
+132083,bid,"SIA ""421C""",bid_status,DISQUALIFIED,WON,mismatch
+132083,bid,"SIA ""421C""",disqualification_reason,piedāvājums neatbilst Iepirkuma nolikuma 32.1. un 27. punkta prasībai,"pretendenta SIA ""421C"" iesniegtais piedāvājums neatbilst Iepirkuma nolikuma 32.1. un 27. punkta prasībai",mismatch
+137372,bid,EDURIO LTD filiāle Latvijā,bidder_origin,EE,LV,mismatch
+138937,bid,"SIA ""KPMG Baltics""",bid_status,WON,LOST,mismatch
+138937,bid,"Futurcene SIA; SIA ""INLUD Group""",bid_status,DISQUALIFIED,WON,mismatch
+138937,bid,"Futurcene SIA; SIA ""INLUD Group""",disqualification_reason,"Saskaņā ar Iepirkuma nolikuma 3.4.1. un 4.12.5. punktu Komisija konstatēja, ka uz pretendentu – piegādātāju apvienību, ko veido Futurcene SIA un SIA ""INLUD Group"" ir attiecināms Publisko iepirkumu likuma 42. panta otrās daļas 2. punktā norādītais izslēgšanas iemesls.",Publisko iepirkumu likuma 42. panta otrās daļas 2. punkts,mismatch

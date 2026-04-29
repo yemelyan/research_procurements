@@ -1,0 +1,106 @@
+﻿tender_id,level,entity_key,field,expected,extracted,error_type
+99723,tender,99723_L1,ex_ante_deliverable_required,0,,mismatch
+99723,tender,99723_L1,framework_agreement,0,1,mismatch
+100770,tender,100770_L1,ex_ante_deliverable_required,0,,mismatch
+100770,tender,100770_L1,framework_agreement,0,1,mismatch
+107275,tender,107275_L1,ex_ante_deliverable_required,0,,mismatch
+107275,tender,107275_L1,framework_agreement,0,1,mismatch
+113920,tender,113920_L1,ex_ante_deliverable_required,0,,mismatch
+113920,tender,113920_L1,framework_agreement,0,1,mismatch
+114643,tender,114643_L1,ex_ante_deliverable_required,0,,mismatch
+114643,tender,114643_L1,framework_agreement,0,1,mismatch
+114643,tender,114643_L1,award_value,12866,,mismatch
+114779,tender,114779_L1,ex_ante_deliverable_required,0,,mismatch
+114779,tender,114779_L1,framework_agreement,0,1,mismatch
+114845,tender,114845_L1,ex_ante_deliverable_required,0,,mismatch
+114845,tender,114845_L1,framework_agreement,0,1,mismatch
+114854,tender,114854_L1,ex_ante_deliverable_required,0,,mismatch
+114854,tender,114854_L1,framework_agreement,0,1,mismatch
+114877,tender,114877_L1,ex_ante_deliverable_required,0,,mismatch
+114877,tender,114877_L1,framework_agreement,0,1,mismatch
+115260,tender,115260_L1,ex_ante_deliverable_required,0,,mismatch
+115260,tender,115260_L1,framework_agreement,0,1,mismatch
+115296,tender,115296_L1,ex_ante_deliverable_required,0,,mismatch
+115296,tender,115296_L1,framework_agreement,0,1,mismatch
+115314,tender,115314_L1,ex_ante_deliverable_required,0,,mismatch
+115314,tender,115314_L1,award_value,41999,17735.0,mismatch
+115417,tender,115417_L1,ex_ante_deliverable_required,0,,mismatch
+115417,tender,115417_L1,framework_agreement,0,1,mismatch
+115417,tender,115417_L1,award_value,15000,24000.0,mismatch
+115426,tender,115426_L1,ex_ante_deliverable_required,0,,mismatch
+115426,tender,115426_L1,framework_agreement,0,1,mismatch
+115426,tender,115426_L1,award_value,27360,11500.0,mismatch
+115842,tender,115842_L1,ex_ante_deliverable_required,0,,mismatch
+115952,tender,115952_L1,ex_ante_deliverable_required,0,,mismatch
+115952,tender,115952_L1,framework_agreement,0,1,mismatch
+116196,tender,116196_L1,ex_ante_deliverable_required,0,,mismatch
+117427,tender,117427_L1,ex_ante_deliverable_required,0,,mismatch
+117427,tender,117427_L1,award_value,12000,,mismatch
+118368,tender,118368_L1,ex_ante_deliverable_required,0,,mismatch
+118575,tender,118575_L1,ex_ante_deliverable_required,0,,mismatch
+118597,tender,118597_L1,ex_ante_deliverable_required,0,,mismatch
+118921,tender,118921_L1,ex_ante_deliverable_required,0,,mismatch
+118971,tender,118971_L1,ex_ante_deliverable_required,0,,mismatch
+119172,tender,119172_L1,ex_ante_deliverable_required,0,,mismatch
+119172,tender,119172_L1,framework_agreement,0,1,mismatch
+119172,tender,119172_L1,award_value,41999,,mismatch
+119763,tender,119763_L1,ex_ante_deliverable_required,0,,mismatch
+119841,tender,119841_L1,ex_ante_deliverable_required,0,,mismatch
+121252,tender,121252_L1,ex_ante_deliverable_required,0,,mismatch
+121252,tender,121252_L1,award_value,145000,7500.0,mismatch
+122084,tender,122084_L1,ex_ante_deliverable_required,0,,mismatch
+123370,tender,123370_L1,ex_ante_deliverable_required,0,,mismatch
+125837,tender,125837_L1,ex_ante_deliverable_required,0,,mismatch
+129732,tender,129732_L1,ex_ante_deliverable_required,0,,mismatch
+132042,tender,132042_L1,ex_ante_deliverable_required,0,,mismatch
+132083,tender,132083_L1,ex_ante_deliverable_required,0,,mismatch
+133171,tender,133171_L1,ex_ante_deliverable_required,0,,mismatch
+137372,tender,137372_L1,ex_ante_deliverable_required,0,,mismatch
+138937,tender,138937_L1,ex_ante_deliverable_required,0,,mismatch
+138937,tender,138937_L1,award_value,32800,,mismatch
+144180,tender,144180_L1,ex_ante_deliverable_required,0,,mismatch
+148763,tender,148763_L1,ex_ante_deliverable_required,0,,mismatch
+115426,bid,"""BRI"" SIA ",company_name,"""BRI"" SIA ",,missing_bidder_in_extraction
+117427,bid,"SIA ""Aims Latvija""",company_name,"SIA ""Aims Latvija""",,missing_bidder_in_extraction
+117427,bid,Aims Latvia SIA,company_name,,Aims Latvia SIA,extra_bidder_not_in_gold
+118575,bid,"SIA ""Ardenis""; SIA ""Firma L4""",company_name,"SIA ""Ardenis""; SIA ""Firma L4""",,missing_bidder_in_extraction
+118575,bid,Firma L4 un Ardenis,company_name,,Firma L4 un Ardenis,extra_bidder_not_in_gold
+118971,bid,SIA “Jaunatnes laboratorija” ; SIA “AC Konsultācijas”,company_name,SIA “Jaunatnes laboratorija” ; SIA “AC Konsultācijas”,,missing_bidder_in_extraction
+118971,bid,"SIA ""Jaunrades laboratorija""; SIA ""AC Konsultācijas""",company_name,,"SIA ""Jaunrades laboratorija""; SIA ""AC Konsultācijas""",extra_bidder_not_in_gold
+138937,bid,"Biedrība ""BALTIJAS KRASTI""",company_name,"Biedrība ""BALTIJAS KRASTI""",,missing_bidder_in_extraction
+138937,bid,"""BALTIJAS KRASTI"" Biedrība",company_name,,"""BALTIJAS KRASTI"" Biedrība",extra_bidder_not_in_gold
+99723,bid,"SIA ""Corporate Systems""",disqualification_reason,"Tehniskais piedāvājums neatbilst Konkursa nolikuma 2.pielikuma ""Tehniskā specifikācija"" 24.prasībai.",SIA “Corporate Systems” tehniskais piedāvājums neatbilst Konkursa nolikuma 2.pielikuma “Tehniskā specifikācija” 24.prasībai.,mismatch
+99723,bid,"SIA ""CODEX""",disqualification_reason,"Iesniegtais piedāvājums neatbilst Konkursa nolikuma 2.pielikumā ""Tehniskā specifikācija"" 11. un 17.prasībai.","SIA ""CODEX"" iesniegtais piedāvājums neatbilst Konkursa nolikuma 2.pielikumā “Tehniskā specifikācija” 11. un 17.prasībai.",mismatch
+99723,bid,"AS ""EMERGN""",bidder_origin,LV,NON_LV,mismatch
+100770,bid,"SIA ""ZZ Dats""",bid_status,WON,DISQUALIFIED,mismatch
+100770,bid,"SIA ""ZZ Dats""",bidder_origin,LV;NON_LV,LV,mismatch
+100770,bid,"SIA ""ZZ Dats""",secondary_bidders," iSense Technologies, UAB",,mismatch
+100770,bid,"SIA ""ZZ Dats""",disqualification_reason,,Piedāvājums neatbilst nolikuma prasībām,mismatch
+100770,bid,"AS ""EMERGN""",bid_status,LOST,WON,mismatch
+100770,bid,"AS ""EMERGN""",bidder_origin,LV,NON_LV,mismatch
+114643,bid,Unifiedpost AS,bid_status,WON,UNKNOWN,mismatch
+114643,bid,Unifiedpost AS,bidder_origin,LV,NON_LV,mismatch
+114845,bid,"SIA ""Poligrāfijas grupa Mūkusala""",bid_amount,29220,2435.0,mismatch
+114877,bid,Unifiedpost AS,bidder_origin,LV,NON_LV,mismatch
+114877,bid,"SIA ""ADOPT procurement""",disqualification_reason,"Vērtēšanas rezultātā, Komisija konstatēja, ka pretendenta – Sabiedrības ar ierobežotu atbildību “ADOPT procurement”, Reģ.Nr.40203492624, sniegtā atsauksme neapliecina Nolikuma prasībām atbilstošu pieredzi.",pretendenta sniegtā atsauksme neapliecina Nolikuma prasībām atbilstošu pieredzi,mismatch
+115260,bid,"SIA ""GRIF""",bid_status,WON,DISQUALIFIED,mismatch
+115260,bid,"SIA ""GRIF""",bid_amount,,1045.0,mismatch
+115260,bid,"SIA ""GRIF""",disqualification_reason,,Nepietiekama pieredze un neatbilstība kvalifikācijas prasībām,mismatch
+115260,bid,"SIA ""Darba drošības centrs""",bid_status,LOST,WON,mismatch
+115417,bid,"SIA ""PR KVADRĀTS""",bid_status,WON,DISQUALIFIED,mismatch
+115417,bid,"SIA ""PR KVADRĀTS""",disqualification_reason,,Nepilnības piedāvājumā saskaņā ar Publisko iepirkumu likuma 53.pantu,mismatch
+115417,bid,"SIA ""Klik klik""",bid_status,LOST,WON,mismatch
+115426,bid,"SIA ""Tet Latvija""",bid_amount,27360,11500.0,mismatch
+118597,bid,"SIA ""Eiro Personāls""",bid_amount,,11500.0,mismatch
+118597,bid,"SIA ""Eiro Personāls""",disqualification_reason,tehniskais piedāvājums neatbilst tehniskās specifikācijas prasībām,tehniskais piedāvājums neatbilst tehniskās specifikācijas prasībām (sk. 25.04.2024. komisijas sēdes protokolu Nr.6),mismatch
+119172,bid,VCG Ekspertu grupa,bid_amount,,10770.0,mismatch
+119841,bid,"""Ķemers Business and Law Company"" SIA",bid_status,LOST,DISQUALIFIED,mismatch
+119841,bid,"""Ķemers Business and Law Company"" SIA",disqualification_reason,,Nav piedāvāta zemāka cena,mismatch
+119841,bid,"""Ernst & Young Baltic"" SIA",bid_status,LOST,DISQUALIFIED,mismatch
+119841,bid,"""Ernst & Young Baltic"" SIA",disqualification_reason,,Nav piedāvāta zemāka cena,mismatch
+121252,bid,"SIA ""Fontes Executive Search""",disqualification_reason,pretendenta norādītā kvalifikācija neatbilst nolikuma 3.4.1.5.1. un 3.4.1.5.2.apakšpunkta prasībai,"Nepiešķirt līguma slēgšanas tiesības atklātā konkursā “Personāla atlases konsultanta pakalpojumi augsta līmeņa vadītāju atlases procesā”, identifikācijas Nr. VM 2024/10/vm, SIA “Fontes Executive Search”, vienotais reģistrācijas Nr. 50003764641, pamatojoties uz Publisko iepirkumu likuma 41.panta pirmo daļu un atklāta konkursa nolikuma 4.4.5.punktu, jo pretendenta norādītā kvalifikācija neatbilst nolikuma 3.4.1.5.1. un 3.4.1.5.2.apakšpunkta prasībai.",mismatch
+132083,bid,"SIA ""421C""",disqualification_reason,piedāvājums neatbilst Iepirkuma nolikuma 32.1. un 27. punkta prasībai,"pretendenta SIA ""421C"" iesniegtais piedāvājums neatbilst Iepirkuma nolikuma 32.1. un 27. punkta prasībai.",mismatch
+137372,bid,Triophore OÜ,bid_amount,99000,33000.0,mismatch
+137372,bid,EDURIO LTD filiāle Latvijā,bidder_origin,NON_LV,LV,mismatch
+138937,bid,"Futurcene SIA; SIA ""INLUD Group""",disqualification_reason,"Saskaņā ar Iepirkuma nolikuma 3.4.1. un 4.12.5. punktu Komisija konstatēja, ka uz pretendentu – piegādātāju apvienību, ko veido Futurcene SIA un SIA ""INLUD Group"" ir attiecināms Publisko iepirkumu likuma 42. panta otrās daļas 2. punktā norādītais izslēgšanas iemesls.",Publisko iepirkumu likuma 42. panta otrās daļas 2. punkts,mismatch
+148763,bid,"SIA ""EcoRestore""",bidder_origin,LV,UNKNOWN,mismatch

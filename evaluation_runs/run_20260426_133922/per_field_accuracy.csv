@@ -1,0 +1,12 @@
+﻿field,correct,total,accuracy
+bid.bid_amount,81,87,0.9310344827586207
+bid.bid_status,78,87,0.896551724137931
+bid.bidder_origin,80,87,0.9195402298850575
+bid.disqualification_reason,75,87,0.8620689655172413
+bid.secondary_bidders,86,87,0.9885057471264368
+tender.award_method_type,38,38,1.0
+tender.award_value,29,37,0.7837837837837838
+tender.ex_ante_deliverable_required,0,38,0.0
+tender.framework_agreement,23,38,0.6052631578947368
+tender.price_weight,38,38,1.0
+tender.quality_weight,38,38,1.0

@@ -1,0 +1,20 @@
+﻿tender_id,level,entity_key,field,expected,extracted,error_type
+99723,bid,"SIA ""Corporate Systems""",bid_status,DISQUALIFIED,LOST,mismatch
+99723,bid,"SIA ""Corporate Systems""",disqualification_reason,"Tehniskais piedāvājums neatbilst Konkursa nolikuma 2.pielikuma ""Tehniskā specifikācija"" 24.prasībai.",,mismatch
+100770,bid,"SIA ""ZZ Dats""",bid_status,WON,LOST,mismatch
+100770,bid,"SIA ""ZZ Dats""",secondary_bidders," iSense Technologies, UAB",,mismatch
+100770,bid,"AS ""EMERGN""",bid_status,LOST,WON,mismatch
+114877,bid,"SIA ""ADOPT procurement""",bid_status,DISQUALIFIED,LOST,mismatch
+114877,bid,"SIA ""ADOPT procurement""",disqualification_reason,"Vērtēšanas rezultātā, Komisija konstatēja, ka pretendenta – Sabiedrības ar ierobežotu atbildību “ADOPT procurement”, Reģ.Nr.40203492624, sniegtā atsauksme neapliecina Nolikuma prasībām atbilstošu pieredzi.",,mismatch
+115260,bid,"SIA ""GRIF""",bid_status,WON,LOST,mismatch
+115260,bid,"SIA ""Darba drošības centrs""",bid_status,LOST,WON,mismatch
+118575,bid,"SIA ""Ardenis""; SIA ""Firma L4""",bid_status,DISQUALIFIED,LOST,mismatch
+118575,bid,"SIA ""Ardenis""; SIA ""Firma L4""",disqualification_reason,"pamatojoties uz Nolikuma 4.5.1., 4.5.2. un 4.5.3. apakšpunktos noteiktajām prasībām — piedāvājums neatbilst ekspertu kvalifikācijas un pieredzes prasībām enerģētikas, lauksaimniecības un emisiju prognožu jomās.",,mismatch
+118597,bid,"SIA ""Eiro Personāls""",bid_status,DISQUALIFIED,LOST,mismatch
+118597,bid,"SIA ""Eiro Personāls""",disqualification_reason,tehniskais piedāvājums neatbilst tehniskās specifikācijas prasībām,,mismatch
+119841,bid,"SIA ""Audita Akadēmija""",bid_status,DISQUALIFIED,LOST,mismatch
+119841,bid,"SIA ""Audita Akadēmija""",disqualification_reason,Piedāvājums tika atzīts par neatbilstošu Iepirkuma nolikuma 3.2.3 apakšpunkta prasībām,,mismatch
+121252,bid,"SIA ""Fontes Executive Search""",bid_status,DISQUALIFIED,LOST,mismatch
+121252,bid,"SIA ""Fontes Executive Search""",disqualification_reason,pretendenta norādītā kvalifikācija neatbilst nolikuma 3.4.1.5.1. un 3.4.1.5.2.apakšpunkta prasībai,,mismatch
+138937,bid,"Futurcene SIA; SIA ""INLUD Group""",bid_status,DISQUALIFIED,LOST,mismatch
+138937,bid,"Futurcene SIA; SIA ""INLUD Group""",disqualification_reason,"Saskaņā ar Iepirkuma nolikuma 3.4.1. un 4.12.5. punktu Komisija konstatēja, ka uz pretendentu – piegādātāju apvienību, ko veido Futurcene SIA un SIA ""INLUD Group"" ir attiecināms Publisko iepirkumu likuma 42. panta otrās daļas 2. punktā norādītais izslēgšanas iemesls.",,mismatch

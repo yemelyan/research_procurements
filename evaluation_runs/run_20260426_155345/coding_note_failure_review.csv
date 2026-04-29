@@ -1,0 +1,10 @@
+﻿tender_id,level,entity_key,field,expected,extracted,error_type,model_flags_issues
+115426,bid,"""BRI"" SIA ",company_name,"""BRI"" SIA ",,missing_bidder_in_extraction,"Winner name not confidently evidenced in selected document text: SIA ""Tet"" | Potential hallucinated bidder rows removed due to missing text evidence."
+117427,bid,"SIA ""Aims Latvija""",company_name,"SIA ""Aims Latvija""",,missing_bidder_in_extraction,
+117427,bid,"SIA ""Aims Latvia""",company_name,,"SIA ""Aims Latvia""",extra_bidder_not_in_gold,
+118575,bid,"SIA ""Ardenis""; SIA ""Firma L4""",company_name,"SIA ""Ardenis""; SIA ""Firma L4""",,missing_bidder_in_extraction,
+118575,bid,"""Firma L4"" SIA; ""Ardenis"" SIA",company_name,,"""Firma L4"" SIA; ""Ardenis"" SIA",extra_bidder_not_in_gold,
+118971,bid,SIA “Jaunatnes laboratorija” ; SIA “AC Konsultācijas”,company_name,SIA “Jaunatnes laboratorija” ; SIA “AC Konsultācijas”,,missing_bidder_in_extraction,
+118971,bid,Personu grupa “SIA “Jaunatnes laboratorija” un SIA “AC Konsultācijas””,company_name,,Personu grupa “SIA “Jaunatnes laboratorija” un SIA “AC Konsultācijas””,extra_bidder_not_in_gold,
+138937,bid,"Biedrība ""BALTIJAS KRASTI""",company_name,"Biedrība ""BALTIJAS KRASTI""",,missing_bidder_in_extraction,
+138937,bid,"""BALTIJAS KRASTI"" Biedrība",company_name,,"""BALTIJAS KRASTI"" Biedrība",extra_bidder_not_in_gold,

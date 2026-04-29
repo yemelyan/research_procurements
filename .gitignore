@@ -10,7 +10,6 @@ config.local.py
 *.pem
 
 # Generated outputs/logs
-evaluation_runs/
 raw_responses/
 *.log
 extraction_*.xlsx

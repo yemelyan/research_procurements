@@ -1,0 +1,23 @@
+﻿tender_id,level,entity_key,field,expected,extracted,error_type
+99723,bid,"SIA ""ZZ Dats""",bid_status,LOST,DISQUALIFIED,mismatch
+99723,bid,"SIA ""ZZ Dats""",disqualification_reason,,"SIA ""ZZ Dats"" piedāvājums neatbilst Konkursa nolikuma prasībām",mismatch
+100770,bid,"SIA ""ZZ Dats""",bid_status,WON,LOST,mismatch
+100770,bid,"SIA ""ZZ Dats""",secondary_bidders," iSense Technologies, UAB",,mismatch
+100770,bid,"AS ""EMERGN""",bid_status,LOST,WON,mismatch
+114643,bid,Unifiedpost AS,bid_status,WON,UNKNOWN,mismatch
+114845,bid,"SIA ""Poligrāfijas grupa Mūkusala""",secondary_bidders,,Sabiedrība ar ierobežotu atbildību “RELLER”,mismatch
+115260,bid,"SIA ""GRIF""",bid_status,WON,DISQUALIFIED,mismatch
+115260,bid,"SIA ""GRIF""",disqualification_reason,,piedāvājums neatbilst nolikuma prasībām,mismatch
+115260,bid,"SIA ""Darba drošības centrs""",bid_status,LOST,WON,mismatch
+115417,bid,"SIA ""REPRISE""",bid_status,LOST,DISQUALIFIED,mismatch
+115417,bid,"SIA ""REPRISE""",disqualification_reason,,piedāvājums neatbilst nolikuma prasībām,mismatch
+115417,bid,"SIA ""Marketing Angels""",bid_status,LOST,DISQUALIFIED,mismatch
+115417,bid,"SIA ""Marketing Angels""",disqualification_reason,,piedāvājums iesniegts pēc termiņa,mismatch
+115417,bid,"SIA ""Klik klik""",bid_status,LOST,DISQUALIFIED,mismatch
+115417,bid,"SIA ""Klik klik""",disqualification_reason,,piedāvājums neatbilst nolikuma prasībām,mismatch
+115417,bid,"SIA ""Alpha Baltic Media""",bid_status,LOST,DISQUALIFIED,mismatch
+115417,bid,"SIA ""Alpha Baltic Media""",disqualification_reason,,piedāvājums iesniegts pēc termiņa,mismatch
+115426,bid,"""BRI"" SIA",bid_status,LOST,DISQUALIFIED,mismatch
+115426,bid,"""BRI"" SIA",disqualification_reason,,piedāvājums neatbilst nolikuma prasībām,mismatch
+121252,bid,SIA Human Source,bid_status,LOST,UNKNOWN,mismatch
+125837,bid,"SIA ""Ernst & Young Baltic""",bid_status,LOST,UNKNOWN,mismatch
